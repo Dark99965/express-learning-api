@@ -1,0 +1,17 @@
+{
+  "name": "express-learning-api",
+  "version": "1.0.0",
+  "description": "this is my first ever express project...     Wish me luck!",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon src/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
